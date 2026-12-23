@@ -50,7 +50,7 @@ to its most cost-effective safe path: an approved answer, a lightweight model, o
 
 English, French and Spanish from zero to C2, explained in Saudi Arabic, with full STEP exam prep.
 
-~230 lessons · 2,000 exercises · ~9,500 audio clips · FSRS-5 spaced repetition · AI conversation practice
+~230 lessons · 2,000+ exercises · 9,500+ audio clips · FSRS-5 spaced repetition · AI conversation practice
 
 <sub>Next.js 15 · TypeScript · PostgreSQL · Prisma · Gemini</sub><br>
 <sub>Private repository</sub>
@@ -113,15 +113,15 @@ daily Excel exports, and supported a data migration from Microsoft Access to SQL
 <summary><b>Certificates</b></summary>
 <br>
 
-| Certificate | Issuer | Issued |
-| :-- | :-- | :-- |
-| Fundamentals of Accelerated Computing with CUDA C++ — final assessment 100/100 | NVIDIA Deep Learning Institute · SDAIA Academy | — |
-| Fundamentals of Accelerated Computing with CUDA Python | NVIDIA Deep Learning Institute · SDAIA Academy | — |
-| The Art of Compressing LLMs: Pruning, Distillation, and Quantization Demystified | NVIDIA Deep Learning Institute · SDAIA Academy | — |
-| Certificate of Appreciation — Co-op Training | Saudi Arabia Railways (SAR) | May 2026 |
-| Python Basics | University of Michigan | Nov 2025 |
-| Introduction to SQL for BigQuery and Cloud SQL | Google Cloud Skills Boost | Nov 2025 |
-| Python for Data Analysis: Pandas & NumPy | Coursera Project Network | Nov 2025 |
-| Foundations: Data, Data, Everywhere | Google | Oct 2025 |
+| Certificate | Issuer |
+| :-- | :-- |
+| Fundamentals of Accelerated Computing with CUDA C++ — final assessment 100/100 | NVIDIA Deep Learning Institute · SDAIA Academy |
+| Fundamentals of Accelerated Computing with CUDA Python | NVIDIA Deep Learning Institute · SDAIA Academy |
+| The Art of Compressing LLMs: Pruning, Distillation, and Quantization Demystified | NVIDIA Deep Learning Institute · SDAIA Academy |
+| Certificate of Appreciation — Co-op Training | Saudi Arabia Railways (SAR) |
+| Python Basics | University of Michigan |
+| Introduction to SQL for BigQuery and Cloud SQL | Google Cloud Skills Boost |
+| Python for Data Analysis: Pandas & NumPy | Coursera Project Network |
+| Foundations: Data, Data, Everywhere | Google |
 
 </details>
