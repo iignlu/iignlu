@@ -75,7 +75,7 @@ Zero dependencies, runs free on GitHub Actions, and watched by its own dead-man'
 **Diabetic Retinopathy Detection** &nbsp;<sub><a href="https://github.com/iignlu/Graduation-Project">source ↗</a></sub>
 
 Graduation project, built in a team of four. Grades diabetic retinopathy into five severity levels from a
-single retinal photograph, behind a patient-friendly web app — 98.44% validation accuracy.
+single retinal photograph, behind a patient-friendly web app.
 
 <sub>PyTorch · Swin Transformer V2 · Flask</sub>
 
